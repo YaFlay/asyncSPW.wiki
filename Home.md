@@ -2,7 +2,7 @@
 For install package use `pip3 install asyncspw`
 For import library in your code use `import asyncspw`
 ## Classes
-* [Api](https://github.com/YaFlay/asyncSPW/blob/main/asyncSPW/asyncSPW.py)
+* [Api](https://github.com/YaFlay/asyncSPW/wiki/api)
 * [User](https://github.com/YaFlay/asyncSPW/blob/main/asyncSPW/User.py)
 * [Skin](https://github.com/YaFlay/asyncSPW/blob/main/asyncSPW/getSkin.py)
   * Capes
